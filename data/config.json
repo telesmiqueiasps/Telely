@@ -1,0 +1,51 @@
+{
+  "app": {
+    "name": "TeleLy",
+    "version": "",
+    "releaseDate": "",
+    "size": "",
+    "os": "Windows 10 ou 11 (64 bits)",
+    "kind": "portable",
+    "sha256": "",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=COLE_O_ID_DO_ARQUIVO",
+    "fallbackUrl": "https://drive.google.com/file/d/COLE_O_ID_DO_ARQUIVO/view",
+    "mirrors": [],
+    "changelog": [
+      {
+        "version": "",
+        "date": "",
+        "notes": []
+      }
+    ]
+  },
+  "price": {
+    "note": ""
+  },
+  "songs": {
+    "notice": "",
+    "all": {
+      "url": "",
+      "type": "folder",
+      "count": 0,
+      "size": ""
+    },
+    "artists": [
+      {
+        "name": "Exemplo de Artista",
+        "count": 0,
+        "size": "",
+        "url": "",
+        "type": "file"
+      }
+    ]
+  },
+  "contact": {
+    "email": "",
+    "whatsapp": "",
+    "instagram": ""
+  },
+  "site": {
+    "url": "https://SEU-DOMINIO.netlify.app",
+    "language": "pt-BR"
+  }
+}

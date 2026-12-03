@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Músicas para importar no TeleLy — Biblioteca em .txt</title>
+  <meta name="description" content="Baixe pastas de letras de músicas em .txt organizadas por artista, prontas para importar no TeleLy e projetar nos cultos.">
+  <meta name="theme-color" content="#00103C">
+  <link rel="canonical" href="https://SEU-DOMINIO.netlify.app/musicas/">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="TeleLy">
+  <meta property="og:title" content="Músicas para importar no TeleLy — Biblioteca em .txt">
+  <meta property="og:description" content="Pastas de letras em .txt organizadas por artista, prontas para importar no TeleLy.">
+  <meta property="og:url" content="https://SEU-DOMINIO.netlify.app/musicas/">
+  <meta property="og:image" content="https://SEU-DOMINIO.netlify.app/assets/img/brand/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Músicas para importar no TeleLy — Biblioteca em .txt">
+  <meta name="twitter:description" content="Pastas de letras em .txt organizadas por artista, prontas para importar no TeleLy.">
+  <meta name="twitter:image" content="https://SEU-DOMINIO.netlify.app/assets/img/brand/og-image.png">
+
+  <!-- Ícones -->
+  <link rel="icon" href="/assets/img/brand/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/img/brand/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Tipografia -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Figtree:wght@400;500;600&family=Outfit:wght@600;700&display=swap">
+
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!--
+    Analytics que respeita privacidade (desativado por padrão).
+    Se desejar usar Plausible ou Umami sem cookies, cole o script abaixo e remova os comentários:
+    <script defer data-domain="SEU-DOMINIO.netlify.app" src="https://plausible.io/js/script.js"></script>
+  -->
+</head>
+<body data-config-path="/data/config.json" data-example-path="/data/exemplo-musica.txt">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="header__brand" href="/" aria-label="TeleLy — página inicial">
+        <img class="header__logo header__logo--dark" src="/assets/img/logo/logo_escuro.png" alt="TeleLy" width="2376" height="879" decoding="async">
+        <img class="header__logo header__logo--light" src="/assets/img/logo/logo.png" alt="TeleLy" width="2376" height="879" decoding="async">
+      </a>
+
+      <nav class="header__nav" aria-label="Navegação principal">
+        <ul class="header__links">
+          <li><a class="header__link" href="/#recursos">Recursos</a></li>
+          <li><a class="header__link" href="/#como-usar">Como usar</a></li>
+          <li><a class="header__link" href="/musicas/" aria-current="page">Músicas</a></li>
+          <li><a class="header__link" href="/#perguntas">Perguntas</a></li>
+        </ul>
+        <a class="btn header__cta" href="/#baixar">Baixar</a>
+      </nav>
+
+      <button class="header__toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Menu principal móvel">
+      <ul class="mobile-menu__links">
+        <li><a href="/#recursos">Recursos</a></li>
+        <li><a href="/#como-usar">Como usar</a></li>
+        <li><a href="/musicas/" aria-current="page">Músicas</a></li>
+        <li><a href="/#perguntas">Perguntas</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__footer">
+      <a class="btn btn--primary btn--large" href="/#baixar">Baixar para Windows</a>
+    </div>
+  </div>
+
+  <main id="conteudo">
+    <!-- 8.1 Cabeçalho da página + 8.2 Bloco "Baixar tudo" -->
+    <section class="page-hero" aria-labelledby="musicas-title">
+      <div class="container">
+        <p class="eyebrow">BIBLIOTECA EM .TXT</p>
+        <h1 class="page-hero__title" id="musicas-title">Músicas para importar no TeleLy</h1>
+        <p class="page-hero__subtitle">Arquivos .txt prontos, organizados por artista. Baixe a pasta de quem você precisa ou tudo de uma vez.</p>
+
+        <div class="songs-all" data-songs-all hidden>
+          <a class="btn btn--primary btn--large" href="#" target="_blank" rel="noopener" data-songs-all-btn>Baixar todas as músicas</a>
+          <span class="songs-all__meta mono" data-songs-all-meta hidden></span>
+        </div>
+      </div>
+      <div class="hero__sentinel" id="hero-sentinel" aria-hidden="true"></div>
+    </section>
+
+    <!-- 8.3 Lista de artistas -->
+    <section class="section section--paper" aria-labelledby="artistas-title">
+      <div class="container">
+        <h2 class="sr-only" id="artistas-title">Lista de artistas</h2>
+
+        <div class="songs-toolbar">
+          <div class="search-field">
+            <label class="sr-only" for="artist-search">Buscar artista</label>
+            <input class="search-field__input" type="search" id="artist-search" placeholder="Buscar artista..." autocomplete="off">
+          </div>
+          <p class="songs-count mono" id="artists-count" aria-live="polite"></p>
+        </div>
+
+        <nav class="alpha-nav" id="alpha-nav" aria-label="Índice alfabético de artistas" hidden></nav>
+
+        <div class="artist-groups" id="artist-groups"></div>
+
+        <div class="empty-state" id="empty-search" hidden>
+          <p id="empty-search-text">Nenhum artista encontrado.</p>
+          <button class="btn btn--outline btn--small" type="button" id="clear-search">Limpar busca</button>
+        </div>
+
+        <div class="empty-state" id="empty-catalog" hidden>
+          <p>As pastas de músicas ainda estão sendo organizadas. Em breve os links estarão disponíveis aqui.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8.4 Como importar no TeleLy -->
+    <section class="section section--white" id="como-importar" aria-labelledby="importar-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow eyebrow--dark">Passo a passo</p>
+          <h2 id="importar-title">Como importar no TeleLy</h2>
+        </header>
+
+        <ol class="steps">
+          <li class="steps__item">
+            <span class="steps__num">01</span>
+            <p class="steps__text"><strong>Baixe e descompacte</strong> a pasta do artista no seu computador.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__num">02</span>
+            <p class="steps__text">No TeleLy, abra a aba <strong>Músicas</strong>, clique em <strong>Nova música</strong> e escolha <strong>Importar .txt</strong>.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__num">03</span>
+            <p class="steps__text"><strong>Selecione</strong> um ou vários arquivos <code class="steps__code">.txt</code> de uma vez para adicionar ao catálogo.</p>
+          </li>
+        </ol>
+
+        <div data-example-block hidden style="margin-top: 2.5rem;">
+          <h3 style="font-size: 1.125rem;">Exemplo do formato aceito</h3>
+          <p style="margin-top: 0.4rem; color: var(--muted);">Arquivo de referência carregado de <code class="steps__code">data/exemplo-musica.txt</code>.</p>
+          <pre class="code-block"><code id="example-code"></code></pre>
+        </div>
+
+        <p class="notice-box" data-songs-notice>As letras pertencem aos seus autores e editoras. Esta biblioteca é oferecida para uso em cultos e reuniões da igreja. Se você é titular de algum conteúdo e deseja a remoção, entre em contato.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <img class="footer__logo" src="/assets/img/logo/logo_escuro.png" alt="TeleLy" width="2376" height="879" loading="lazy" decoding="async">
+          <p class="footer__copy">Sistema desenvolvido por Miquéias Teles, 2026. Todos os direitos reservados.</p>
+        </div>
+
+        <nav aria-label="Links do rodapé">
+          <ul class="footer__nav">
+            <li><a href="/#baixar">Baixar</a></li>
+            <li><a href="/musicas/" aria-current="page">Músicas</a></li>
+            <li><a href="/#perguntas">Perguntas</a></li>
+            <li><a href="/#contato" data-footer-contact>Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <p class="footer__notice" data-songs-notice>As letras pertencem aos seus autores e editoras. Esta biblioteca é oferecida para uso em cultos e reuniões da igreja. Se você é titular de algum conteúdo e deseja a remoção, entre em contato.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+  <script src="/js/musicas.js" defer></script>
+</body>
+</html>

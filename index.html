@@ -1,1 +1,559 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TeleLy — Projeção de slides, músicas e Bíblia para igrejas</title>
+  <meta name="description" content="Programa para Windows de projeção para cultos: slides em PDF, letras de músicas, Bíblia, imagens e vídeos em duas telas, sem precisar de internet.">
+  <meta name="theme-color" content="#00103C">
+  <link rel="canonical" href="https://SEU-DOMINIO.netlify.app/">
 
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="TeleLy">
+  <meta property="og:title" content="TeleLy — Projeção de slides, músicas e Bíblia para igrejas">
+  <meta property="og:description" content="Programa para Windows de projeção para cultos: slides em PDF, letras de músicas, Bíblia, imagens e vídeos em duas telas, sem precisar de internet.">
+  <meta property="og:url" content="https://SEU-DOMINIO.netlify.app/">
+  <meta property="og:image" content="https://SEU-DOMINIO.netlify.app/assets/img/brand/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TeleLy — Projeção de slides, músicas e Bíblia para igrejas">
+  <meta name="twitter:description" content="Programa para Windows de projeção para cultos: slides em PDF, letras de músicas, Bíblia, imagens e vídeos em duas telas, sem precisar de internet.">
+  <meta name="twitter:image" content="https://SEU-DOMINIO.netlify.app/assets/img/brand/og-image.png">
+
+  <!-- Ícones -->
+  <link rel="icon" href="/assets/img/brand/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/img/brand/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Tipografia (Outfit, Figtree e DM Mono com display=swap) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Figtree:wght@400;500;600&family=Outfit:wght@600;700&display=swap">
+
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!--
+    Analytics que respeita privacidade (desativado por padrão).
+    Se desejar usar Plausible ou Umami sem cookies, cole o script abaixo e remova os comentários:
+    <script defer data-domain="SEU-DOMINIO.netlify.app" src="https://plausible.io/js/script.js"></script>
+  -->
+
+  <script type="application/ld+json" id="ld-software">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "TeleLy",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Windows 10, Windows 11",
+    "description": "Programa para Windows de projeção para cultos: slides em PDF, letras de músicas, Bíblia, imagens e vídeos em duas telas, funcionando offline.",
+    "url": "https://SEU-DOMINIO.netlify.app/",
+    "author": {
+      "@type": "Person",
+      "name": "Miquéias Teles"
+    }
+  }
+  </script>
+</head>
+<body data-config-path="/data/config.json">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="header__brand" href="/" aria-label="TeleLy — página inicial">
+        <img class="header__logo header__logo--dark" src="/assets/img/logo/logo_escuro.png" alt="TeleLy" width="2376" height="879" decoding="async">
+        <img class="header__logo header__logo--light" src="/assets/img/logo/logo.png" alt="TeleLy" width="2376" height="879" decoding="async">
+      </a>
+
+      <nav class="header__nav" aria-label="Navegação principal">
+        <ul class="header__links">
+          <li><a class="header__link" href="#recursos">Recursos</a></li>
+          <li><a class="header__link" href="#como-usar">Como usar</a></li>
+          <li><a class="header__link" href="/musicas/">Músicas</a></li>
+          <li><a class="header__link" href="#perguntas">Perguntas</a></li>
+        </ul>
+        <a class="btn header__cta" href="#baixar">Baixar</a>
+      </nav>
+
+      <button class="header__toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Menu principal móvel">
+      <ul class="mobile-menu__links">
+        <li><a href="#recursos">Recursos</a></li>
+        <li><a href="#como-usar">Como usar</a></li>
+        <li><a href="/musicas/">Músicas</a></li>
+        <li><a href="#perguntas">Perguntas</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__footer">
+      <a class="btn btn--primary btn--large" href="#baixar">Baixar para Windows</a>
+    </div>
+  </div>
+
+  <main id="conteudo">
+    <!-- 6.1 Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__beam" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <div class="hero__copy">
+          <p class="eyebrow">PROJEÇÃO PARA IGREJAS · WINDOWS</p>
+          <h1 class="hero__title" id="hero-title">Projeção para o culto, sem complicação.</h1>
+          <p class="hero__subtitle">O TeleLy projeta slides, letras de músicas e a Bíblia na tela do projetor, direto do seu computador e sem precisar de internet.</p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--large" href="https://drive.google.com/uc?export=download&amp;id=COLE_O_ID_DO_ARQUIVO" rel="noopener" download data-download-btn>Baixar para Windows</a>
+            <span class="hero__price-note" data-price-note hidden></span>
+            <a class="link-subtle" href="#recursos">Ver como funciona ↓</a>
+          </div>
+
+          <p class="hero__meta mono" data-hero-meta hidden></p>
+        </div>
+
+        <div class="hero__stage">
+          <div class="frame">
+            <div class="shot" data-shot>
+              <picture>
+                <img src="/assets/img/screens/01-apresentacoes.png" alt="Tela principal do TeleLy mostrando a aba Apresentações com grade de miniaturas dos slides" width="1920" height="1080" decoding="async" fetchpriority="high">
+              </picture>
+              <div class="shot__placeholder" aria-hidden="true">
+                <span class="shot__placeholder-label">Print do aplicativo (16:9)</span>
+                <span class="shot__placeholder-file">assets/img/screens/01-apresentacoes.png</span>
+                <span class="shot__placeholder-desc">Aba Apresentações com a grade de miniaturas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__sentinel" id="hero-sentinel" aria-hidden="true"></div>
+    </section>
+
+    <!-- 6.2 Faixa de fatos -->
+    <section class="facts" aria-label="Características principais">
+      <div class="container">
+        <div class="facts__grid">
+          <div class="facts__item">
+            <h2 class="facts__title">Funciona sem internet</h2>
+            <p class="facts__text">Os dados ficam no seu computador.</p>
+          </div>
+          <div class="facts__item">
+            <h2 class="facts__title">Duas telas</h2>
+            <p class="facts__text">Você controla no PC e o público vê no projetor.</p>
+          </div>
+          <div class="facts__item">
+            <h2 class="facts__title">Feito para o culto</h2>
+            <p class="facts__text">Bíblia, músicas e slides no mesmo lugar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.3 Recursos -->
+    <section class="section section--paper" id="recursos" aria-labelledby="recursos-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow eyebrow--dark">Recursos</p>
+          <h2 id="recursos-title">Tudo o que entra na projeção, organizado em um só painel.</h2>
+        </header>
+
+        <div class="chapters">
+          <!-- 01 Slides em PDF -->
+          <article class="chapter">
+            <div class="chapter__body">
+              <span class="chapter__num">01</span>
+              <h3 class="chapter__title">Slides em PDF</h3>
+              <p class="chapter__text">Importe o PDF, o TeleLy separa as páginas e você projeta uma a uma na segunda tela. Marque o que já foi apresentado para acompanhar uma apresentação em partes.</p>
+            </div>
+            <div class="chapter__media">
+              <div class="frame frame--light">
+                <div class="shot shot--light-bg" data-shot>
+                  <picture>
+                    <img src="/assets/img/screens/01-apresentacoes.png" alt="Aba Apresentações do TeleLy com slides em PDF separados por página" width="1920" height="1080" loading="lazy" decoding="async">
+                  </picture>
+                  <div class="shot__placeholder" aria-hidden="true">
+                    <span class="shot__placeholder-label">Print esperado</span>
+                    <span class="shot__placeholder-file">assets/img/screens/01-apresentacoes.png</span>
+                    <span class="shot__placeholder-desc">Aba Apresentações com a grade de miniaturas</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 Bíblia -->
+          <article class="chapter chapter--reverse">
+            <div class="chapter__body">
+              <span class="chapter__num">02</span>
+              <h3 class="chapter__title">Bíblia</h3>
+              <p class="chapter__text">Várias versões já vêm embutidas. Digite o livro, o capítulo e o versículo e projete em tela cheia, com a referência no rodapé. Um histórico guarda as leituras de cada dia.</p>
+            </div>
+            <div class="chapter__media" data-shot-group>
+              <div class="chapter__switcher" role="group" aria-label="Alternar tela da Bíblia">
+                <button class="chapter__switch-btn" type="button" aria-pressed="true" data-shot-target="biblia-painel">Painel</button>
+                <button class="chapter__switch-btn" type="button" aria-pressed="false" data-shot-target="biblia-projecao">Projeção</button>
+              </div>
+              <div class="frame frame--light">
+                <div class="shot shot--light-bg" data-shot data-shot-id="biblia-painel">
+                  <picture>
+                    <img src="/assets/img/screens/02-biblia.png" alt="Aba Bíblia do TeleLy com busca por livro, capítulo e versículo" width="1920" height="1080" loading="lazy" decoding="async">
+                  </picture>
+                  <div class="shot__placeholder" aria-hidden="true">
+                    <span class="shot__placeholder-label">Print esperado</span>
+                    <span class="shot__placeholder-file">assets/img/screens/02-biblia.png</span>
+                    <span class="shot__placeholder-desc">Aba Bíblia com busca livro → capítulo → versículo</span>
+                  </div>
+                </div>
+                <div class="shot shot--light-bg" data-shot data-shot-id="biblia-projecao" hidden>
+                  <picture>
+                    <img src="/assets/img/screens/04-projecao-biblia.png" alt="Tela de projeção em tela cheia do TeleLy exibindo um versículo bíblico com referência no rodapé" width="1920" height="1080" loading="lazy" decoding="async">
+                  </picture>
+                  <div class="shot__placeholder" aria-hidden="true">
+                    <span class="shot__placeholder-label">Print esperado</span>
+                    <span class="shot__placeholder-file">assets/img/screens/04-projecao-biblia.png</span>
+                    <span class="shot__placeholder-desc">Tela de projeção em tela cheia com um versículo</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 Músicas -->
+          <article class="chapter">
+            <div class="chapter__body">
+              <span class="chapter__num">03</span>
+              <h3 class="chapter__title">Músicas</h3>
+              <p class="chapter__text">Monte o repertório do dia, arraste para reordenar e projete a letra estrofe por estrofe, com um slide de título e autor no começo. Importe várias letras de uma vez a partir de arquivos .txt.</p>
+            </div>
+            <div class="chapter__media" data-shot-group>
+              <div class="chapter__switcher" role="group" aria-label="Alternar tela de Músicas">
+                <button class="chapter__switch-btn" type="button" aria-pressed="true" data-shot-target="musicas-painel">Painel</button>
+                <button class="chapter__switch-btn" type="button" aria-pressed="false" data-shot-target="musicas-projecao">Projeção</button>
+              </div>
+              <div class="frame frame--light">
+                <div class="shot shot--light-bg" data-shot data-shot-id="musicas-painel">
+                  <picture>
+                    <img src="/assets/img/screens/03-musicas.png" alt="Aba Músicas do TeleLy com o repertório do dia e estrofes da letra" width="1920" height="1080" loading="lazy" decoding="async">
+                  </picture>
+                  <div class="shot__placeholder" aria-hidden="true">
+                    <span class="shot__placeholder-label">Print esperado</span>
+                    <span class="shot__placeholder-file">assets/img/screens/03-musicas.png</span>
+                    <span class="shot__placeholder-desc">Aba Músicas com o repertório do dia</span>
+                  </div>
+                </div>
+                <div class="shot shot--light-bg" data-shot data-shot-id="musicas-projecao" hidden>
+                  <picture>
+                    <img src="/assets/img/screens/05-projecao-musica.png" alt="Tela de projeção em tela cheia do TeleLy exibindo uma estrofe de música" width="1920" height="1080" loading="lazy" decoding="async">
+                  </picture>
+                  <div class="shot__placeholder" aria-hidden="true">
+                    <span class="shot__placeholder-label">Print esperado</span>
+                    <span class="shot__placeholder-file">assets/img/screens/05-projecao-musica.png</span>
+                    <span class="shot__placeholder-desc">Tela de projeção em tela cheia com uma letra</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 Imagens e vídeos -->
+          <article class="chapter chapter--reverse">
+            <div class="chapter__body">
+              <span class="chapter__num">04</span>
+              <h3 class="chapter__title">Imagens e vídeos</h3>
+              <p class="chapter__text">Projete imagens (PNG, JPG) e vídeos (MP4, MOV) em tamanho grande, no mesmo painel de controle.</p>
+            </div>
+            <div class="chapter__media">
+              <div class="frame frame--light">
+                <div class="shot shot--light-bg" data-shot>
+                  <picture>
+                    <img src="/assets/img/screens/06-imagens-videos.png" alt="Abas Imagens e Vídeos do TeleLy no painel de controle" width="1920" height="1080" loading="lazy" decoding="async">
+                  </picture>
+                  <div class="shot__placeholder" aria-hidden="true">
+                    <span class="shot__placeholder-label">Print esperado</span>
+                    <span class="shot__placeholder-file">assets/img/screens/06-imagens-videos.png</span>
+                    <span class="shot__placeholder-desc">Abas Imagens/Vídeos</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 Camadas + 6.4 Demo "Projeção" -->
+          <article class="chapter">
+            <div class="chapter__body">
+              <span class="chapter__num">05</span>
+              <h3 class="chapter__title">Camadas</h3>
+              <p class="chapter__text">A Bíblia e as letras entram como camada sobre o slide. Quando você fecha, volta exatamente para onde estava.</p>
+            </div>
+            <div class="chapter__media">
+              <div class="demo-wrap">
+                <div class="demo-tabs" role="tablist" aria-label="Demonstração da tela de projeção">
+                  <button class="demo-tab" type="button" role="tab" id="tab-slide" aria-selected="true" aria-controls="panel-slide" tabindex="0">Slide</button>
+                  <button class="demo-tab" type="button" role="tab" id="tab-biblia" aria-selected="false" aria-controls="panel-biblia" tabindex="-1">Bíblia</button>
+                  <button class="demo-tab" type="button" role="tab" id="tab-musica" aria-selected="false" aria-controls="panel-musica" tabindex="-1">Música</button>
+                </div>
+
+                <div class="frame frame--light">
+                  <div class="demo-screen">
+                    <div class="demo-panel demo-slide" role="tabpanel" id="panel-slide" aria-labelledby="tab-slide">
+                      <span class="demo-slide__tag">Slide 03 / 12</span>
+                      <p class="demo-slide__title">Culto de Domingo</p>
+                      <p class="demo-slide__sub">Avisos da semana e programação da igreja</p>
+                    </div>
+
+                    <div class="demo-panel demo-bible" role="tabpanel" id="panel-biblia" aria-labelledby="tab-biblia" hidden>
+                      <p class="demo-bible__verse">O SENHOR é o meu pastor, nada me faltará.</p>
+                      <p class="demo-bible__ref">Salmos 23.1</p>
+                    </div>
+
+                    <div class="demo-panel demo-song" role="tabpanel" id="panel-musica" aria-labelledby="tab-musica" hidden>
+                      <div class="demo-song__head">
+                        <span class="demo-song__title">Título da música</span>
+                        <span class="demo-song__author">Autor</span>
+                      </div>
+                      <p class="demo-song__lines">Primeira linha da estrofe de exemplo<br>Segunda linha para o público cantar</p>
+                    </div>
+                  </div>
+                </div>
+
+                <p class="demo-caption">É assim que o público vê.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Detalhes que fazem diferença -->
+        <div class="details-block">
+          <h3 class="details-block__title">Detalhes que fazem diferença</h3>
+          <ul class="details-list">
+            <li>Modo de teste</li>
+            <li>Janela de teste e overlay</li>
+            <li>Fundo configurável (cor ou imagem)</li>
+            <li>Botões de tamanho de fonte A− / A+</li>
+            <li>Busca rápida ao digitar</li>
+            <li>Tema claro e escuro</li>
+            <li>Remover da biblioteca sem apagar do catálogo</li>
+            <li>Atalhos de teclado (Delete, Esc, Ctrl+L)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.5 Como usar -->
+    <section class="section section--white" id="como-usar" aria-labelledby="como-usar-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow eyebrow--dark">Como usar</p>
+          <h2 id="como-usar-title">Pronto para projetar em três passos.</h2>
+        </header>
+
+        <ol class="steps">
+          <li class="steps__item">
+            <span class="steps__num">01</span>
+            <p class="steps__text"><strong>Baixe</strong> o arquivo e abra o <code class="steps__code">TeleLy.exe</code>.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__num">02</span>
+            <p class="steps__text"><strong>Escolha a tela de projeção</strong> (a do projetor) nas Configurações.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__num">03</span>
+            <p class="steps__text"><strong>Adicione</strong> seus slides, músicas e versículos e projete.</p>
+          </li>
+        </ol>
+
+        <div class="steps__aux">
+          <p>Precisa de músicas? Baixe nossas pastas em .txt e importe de uma vez.</p>
+          <a href="/musicas/">Abrir biblioteca de músicas →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.6 Download -->
+    <section class="section section--dark" id="baixar" aria-labelledby="baixar-title">
+      <div class="container">
+        <div class="download-grid">
+          <div>
+            <p class="eyebrow">Download</p>
+            <h2 id="baixar-title" style="margin-top: 0.6rem;">Baixar o TeleLy</h2>
+
+            <div class="download__actions">
+              <a class="btn btn--primary btn--large" href="https://drive.google.com/uc?export=download&amp;id=COLE_O_ID_DO_ARQUIVO" rel="noopener" download data-download-btn>Baixar para Windows</a>
+              <span class="hero__price-note" data-price-note hidden></span>
+            </div>
+
+            <div class="download__links" data-download-links>
+              <a href="https://drive.google.com/file/d/COLE_O_ID_DO_ARQUIVO/view" target="_blank" rel="noopener" data-fallback-link>Se o download não iniciar, abra no Drive</a>
+            </div>
+
+            <table class="meta-table" data-meta-table hidden>
+              <caption class="sr-only">Informações do arquivo do TeleLy</caption>
+              <tbody>
+                <tr data-meta-row="version" hidden>
+                  <th scope="row">Versão</th>
+                  <td data-meta-val="version"></td>
+                </tr>
+                <tr data-meta-row="releaseDate" hidden>
+                  <th scope="row">Data</th>
+                  <td data-meta-val="releaseDate"></td>
+                </tr>
+                <tr data-meta-row="size" hidden>
+                  <th scope="row">Tamanho</th>
+                  <td data-meta-val="size"></td>
+                </tr>
+                <tr data-meta-row="os" hidden>
+                  <th scope="row">Sistema</th>
+                  <td data-meta-val="os"></td>
+                </tr>
+                <tr data-meta-row="sha256" hidden>
+                  <th scope="row">SHA-256</th>
+                  <td>
+                    <div class="hash-cell">
+                      <span class="hash-value" data-meta-val="sha256"></span>
+                      <button class="btn-copy" type="button" data-copy-hash>Copiar</button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+
+            <p class="download__req mono" data-req-line hidden></p>
+
+            <details class="changelog" data-changelog hidden>
+              <summary>Novidades</summary>
+              <div class="changelog__body" data-changelog-list></div>
+            </details>
+          </div>
+
+          <aside class="smartscreen" aria-labelledby="smartscreen-title">
+            <h3 class="smartscreen__title" id="smartscreen-title">O Windows avisou algo?</h3>
+            <p class="smartscreen__text">Por ser um programa novo e ainda sem certificado pago, o Windows pode mostrar a tela "O Windows protegeu o computador" ao abrir pela primeira vez.</p>
+            <ol class="smartscreen__steps">
+              <li>Clique em <strong>Mais informações</strong>.</li>
+              <li>Clique em <strong>Executar assim mesmo</strong>.</li>
+            </ol>
+            <p class="smartscreen__note">Isso só acontece na primeira abertura. Se quiser conferir a integridade do arquivo baixado, compare o código SHA-256 exibido ao lado.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.7 Teaser de músicas -->
+    <section class="teaser" aria-labelledby="teaser-musicas-title">
+      <div class="container teaser__inner">
+        <div>
+          <h2 id="teaser-musicas-title" style="font-size: clamp(1.35rem, 2.2vw, 1.75rem);">Biblioteca de músicas em .txt</h2>
+          <p class="teaser__text">Pastas organizadas por artista, prontas para importar no TeleLy.</p>
+        </div>
+        <a class="btn btn--outline" href="/musicas/">Abrir biblioteca</a>
+      </div>
+    </section>
+
+    <!-- 6.8 Perguntas -->
+    <section class="section section--paper" id="perguntas" aria-labelledby="perguntas-title">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow eyebrow--dark">Perguntas</p>
+          <h2 id="perguntas-title">Dúvidas frequentes</h2>
+        </header>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Preciso de internet?</summary>
+            <div class="faq-item__answer">
+              <p>Não. Depois de baixado, o TeleLy funciona offline.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Quais versões do Windows funcionam?</summary>
+            <div class="faq-item__answer">
+              <p data-faq-os>Windows 10 ou 11 (64 bits).</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Preciso instalar?</summary>
+            <div class="faq-item__answer">
+              <p data-faq-kind>Não, basta abrir o arquivo.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Como uso duas telas?</summary>
+            <div class="faq-item__answer">
+              <p>Conecte o projetor, escolha a tela de projeção nas Configurações e controle tudo no computador.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Posso usar meus slides do PowerPoint?</summary>
+            <div class="faq-item__answer">
+              <p>Exporte como PDF e importe no TeleLy.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Como importo as músicas?</summary>
+            <div class="faq-item__answer">
+              <p>Abra a aba Músicas, clique em Nova música e escolha importar .txt. Veja o passo a passo completo na <a href="/musicas/#como-importar">biblioteca de músicas</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>O Windows bloqueou o programa.</summary>
+            <div class="faq-item__answer">
+              <p>Por ser um programa novo, o aviso do Windows pode aparecer na primeira execução. Veja o passo a passo no bloco <a href="#baixar">"O Windows avisou algo?"</a> na seção de download.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Onde ficam meus dados?</summary>
+            <div class="faq-item__answer">
+              <p>No seu computador, em um banco local. Nada vai para a internet.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" id="contato">
+            <summary>Encontrei um erro / tenho uma sugestão.</summary>
+            <div class="faq-item__answer" data-faq-contact>
+              <p>Os canais de contato estarão disponíveis aqui em breve.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6.9 Rodapé -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <img class="footer__logo" src="/assets/img/logo/logo_escuro.png" alt="TeleLy" width="2376" height="879" loading="lazy" decoding="async">
+          <p class="footer__copy">Sistema desenvolvido por Miquéias Teles, 2026. Todos os direitos reservados.</p>
+        </div>
+
+        <nav aria-label="Links do rodapé">
+          <ul class="footer__nav">
+            <li><a href="#baixar">Baixar</a></li>
+            <li><a href="/musicas/">Músicas</a></li>
+            <li><a href="#perguntas">Perguntas</a></li>
+            <li><a href="#contato" data-footer-contact>Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <p class="footer__notice" data-songs-notice>As letras pertencem aos seus autores e editoras. Esta biblioteca é oferecida para uso em cultos e reuniões da igreja. Se você é titular de algum conteúdo e deseja a remoção, entre em contato.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

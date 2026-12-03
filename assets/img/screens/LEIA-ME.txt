@@ -1,0 +1,8 @@
+Coloque aqui os prints do TeleLy (PNG, 1920x1080 ou maior, sem dados pessoais):
+01-apresentacoes.png
+02-biblia.png
+03-musicas.png
+04-projecao-biblia.png
+05-projecao-musica.png
+06-imagens-videos.png
+07-configuracoes.png (opcional)
