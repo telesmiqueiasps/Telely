@@ -5,7 +5,7 @@
     "releaseDate": "",
     "size": "",
     "os": "Windows 10 ou 11 (64 bits)",
-    "kind": "portable",
+    "kind": "installer",
     "sha256": "",
     "downloadUrl": "https://drive.google.com/uc?export=download&id=COLE_O_ID_DO_ARQUIVO",
     "fallbackUrl": "https://drive.google.com/file/d/COLE_O_ID_DO_ARQUIVO/view",
@@ -45,7 +45,7 @@
     "instagram": ""
   },
   "site": {
-    "url": "https://SEU-DOMINIO.netlify.app",
+    "url": "https://mytelely.netlify.app",
     "language": "pt-BR"
   }
 }
