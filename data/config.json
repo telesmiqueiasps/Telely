@@ -7,8 +7,8 @@
     "os": "Windows 10 ou 11 (64 bits)",
     "kind": "installer",
     "sha256": "",
-    "downloadUrl": "https://drive.google.com/uc?export=download&id=1I1vGUx0FZ7hf4Vj4rqW7oRDhQZ7Sr_vP",
-    "fallbackUrl": "https://drive.google.com/file/d/1I1vGUx0FZ7hf4Vj4rqW7oRDhQZ7Sr_vP/view",
+    "downloadUrl": "https://github.com/telesmiqueiasps/Telely/releases/latest/download/Telely.exe",
+    "fallbackUrl": "https://github.com/telesmiqueiasps/Telely/releases/latest",
     "mirrors": [],
     "changelog": [
       {
@@ -24,17 +24,17 @@
   "songs": {
     "notice": "",
     "all": {
-      "url": "",
-      "type": "folder",
+      "url": "https://drive.google.com/uc?export=download&id=1AE3gBKLEEYIMUjBlyLiOc-Iw8PbN5u_i",
+      "type": "file",
       "count": 0,
       "size": ""
     },
     "artists": [
       {
-        "name": "Exemplo de Artista",
+        "name": "Projeto Sola",
         "count": 0,
         "size": "",
-        "url": "",
+        "url": "https://drive.google.com/uc?export=download&id=1AE3gBKLEEYIMUjBlyLiOc-Iw8PbN5u_i",
         "type": "file"
       }
     ]
